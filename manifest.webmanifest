@@ -1,1 +1,1 @@
-{"name":"お腹リセット - 習慣管理","short_name":"お腹リセット","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f7f8","theme_color":"#102a43"}
+{"name":"お腹リセット - 習慣管理","short_name":"お腹リセット","description":"体重と運動の記録でお腹引き締めをサポート","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f7f8","theme_color":"#102a43","icons":[{"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
